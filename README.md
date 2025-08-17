@@ -19,15 +19,7 @@ The collected data includes:
 
 ---
 
-## Project Structure
-imdb-scraper/
-│
-├─ main.py # Entry point for running the scraper
-├─ scraper.py # Contains IMDBScraper class with scraping logic
-├─ movies.db # SQLite database created after running the scraper
-├─ requirements.txt # Python dependencies
-└─ README.md # This file
----
+ 
 
 ## Requirements
 - Python 3.8+  

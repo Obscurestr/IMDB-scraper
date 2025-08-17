@@ -43,7 +43,7 @@ pip install selenium webdriver-manager
 
 ### Clone the repository
 ```bash
-git clone https://github.com/yourusername/imdb-scraper.git
+git clone https://github.com/Obscure.str/IMDB-scraper.git
 cd imdb-scraper
 Run the scraper
 bash
